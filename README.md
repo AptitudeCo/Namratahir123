@@ -1,10 +1,12 @@
-# English_Course
+# English Course
 
 A small static site: plain HTML, no build step, no external dependencies — every page opens from disk, offline.
 
 **Full Windows path:** `C:\Users\Ahmed\Downloads\Hermes\Git_REPOS\Namratahir123\`
-**Repository:** `github.com/AptitudeCo/English_Course` — published via GitHub Pages.
-**Live site:** `https://aptitudeco.github.io/English_Course/`
+**Repository:** `github.com/AptitudeCo/Namratahir123` — public, published via GitHub Pages.
+**Live site:** `https://aptitudeco.github.io/Namratahir123/`
+
+The repository is named `Namratahir123` and the site it serves is the English Course. The repo name is the owner's handle; the site inside it is the course. Nothing in the pages depends on the name — every link is relative, so the site works under any path, on disk, or over HTTP.
 
 ## The rule
 
