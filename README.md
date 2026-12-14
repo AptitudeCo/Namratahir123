@@ -27,7 +27,7 @@ The site is three tiers deep and completely flat on disk — 16 files, no subfol
 | [Beginner.html](Beginner.html) | Beginner level | `index.html` + 2 sections |
 | [Elementary.html](Elementary.html) | Elementary level | `index.html` + 3 sections |
 | [Intermediate.html](Intermediate.html) | Intermediate level | `index.html` + 3 sections |
-| [Advance.html](Advance.html) | Advanced level | `index.html` + 3 sections |
+| [Advanced.html](Advanced.html) | Advanced level | `index.html` + 3 sections |
 | [beg-vid.html](beg-vid.html) | Beginner — Videos | `Beginner.html`, `index.html` |
 | [beg-test.html](beg-test.html) | Beginner — Test | `Beginner.html`, `index.html` |
 | [elem-vid.html](elem-vid.html) | Elementary — Videos | `Elementary.html`, `index.html` |
@@ -36,9 +36,9 @@ The site is three tiers deep and completely flat on disk — 16 files, no subfol
 | [int-vid.html](int-vid.html) | Intermediate — Videos | `Intermediate.html`, `index.html` |
 | [int-vocab.html](int-vocab.html) | Intermediate — Vocabulary | `Intermediate.html`, `index.html` |
 | [int-test.html](int-test.html) | Intermediate — Test | `Intermediate.html`, `index.html` |
-| [adv-vid.html](adv-vid.html) | Advanced — Videos | `Advance.html`, `index.html` |
-| [adv-grammar.html](adv-grammar.html) | Advanced — Grammar | `Advance.html`, `index.html` |
-| [adv-test.html](adv-test.html) | Advanced — Test | `Advance.html`, `index.html` |
+| [adv-vid.html](adv-vid.html) | Advanced — Videos | `Advanced.html`, `index.html` |
+| [adv-grammar.html](adv-grammar.html) | Advanced — Grammar | `Advanced.html`, `index.html` |
+| [adv-test.html](adv-test.html) | Advanced — Test | `Advanced.html`, `index.html` |
 
 ## Naming
 
@@ -46,12 +46,12 @@ Two tiers, two conventions — the shape of the site tells you which is which:
 
 | Tier | Pattern | Examples |
 |---|---|---|
-| Level pages | PascalCase | `Beginner.html`, `Elementary.html`, `Intermediate.html`, `Advance.html` |
+| Level pages | PascalCase | `Beginner.html`, `Elementary.html`, `Intermediate.html`, `Advanced.html` |
 | Section pages | level-prefixed kebab-case | `beg-vid.html`, `elem-vocab.html`, `int-test.html`, `adv-grammar.html` |
 
 Prefixes: `beg-` · `elem-` · `int-` · `adv-`. Suffixes: `-vid` · `-vocab` · `-grammar` · `-test`.
 
-## The section matrix — and its two asymmetries
+## The section matrix — and its one asymmetry
 
 | Level | Videos | Vocabulary | Grammar | Test |
 |---|:---:|:---:|:---:|:---:|
@@ -61,7 +61,7 @@ Prefixes: `beg-` · `elem-` · `int-` · `adv-`. Suffixes: `-vid` · `-vocab` ·
 | Advanced | ✅ | — | ✅ | ✅ |
 
 1. **Advanced trades Vocabulary for Grammar.** It is the only level with a standalone grammar page; Elementary and Intermediate fold grammar into their video descriptions instead. Beginner is the only level with two sections.
-2. **`Advance.html` is spelled without the `d`.** The filename and the display name disagree (`Advance.html` → "Advanced"). Every other level's filename matches its title exactly. Renaming to `Advanced.html` would need all four `href`s updated; it was left alone deliberately, and this is the one known inconsistency in the tree.
+2. **`Advanced.html` was once spelled without the `d`.** It was renamed on 2026-09-14, with all four inbound `href`s updated in the same commit. Every level page's filename now matches its display name exactly — `Beginner.html` → "Beginner", `Elementary.html` → "Elementary", `Intermediate.html` → "Intermediate", `Advanced.html` → "Advanced".
 
 ## Current state
 
